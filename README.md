@@ -1,19 +1,29 @@
-# Hi, I’m Rituraj Srivastava
+# Rituraj Srivastava
 
-I build mobile apps and lead product growth in Dubai. I’m especially interested in what happens after someone installs an app. Can they finish the task they came for? What brings them back?
+**Senior Product Management · Mobile apps, marketplaces & subscriptions**  
+Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/) · [Parivar Mitra](https://www.parivarmitra.com/)
 
-[LinkedIn](https://www.linkedin.com/in/whoisrituraj/) · [Parivar Mitra](https://www.parivarmitra.com/)
+I’ve spent 14+ years working on digital products, starting in UX and quality assurance, then moving into development and product leadership. At EGARAGI, I own the product roadmap and lead a team of 15 across product, engineering, design, QA, marketing and operations.
 
-## Building Parivar Mitra
+## Selected product work
 
-I built **Parivar Mitra** to help families in India request services. A family member can speak or type in English, Hindi or Marathi. The assistant collects the request, and a support person can follow up when needed.
+### [EGARAGI · Turning marketplace visits into service requests](https://github.com/whoisrituraj/Garagi)
 
-I designed the flow in Figma, built the mobile app in Flutter and Dart, and connected it to a PHP and MySQL backend. The same system handles quotes, payments and partner assignments. I took the Android app through closed testing on Google Play.
+As Product & Growth Marketing Manager, I set sprint priorities for a UAE automotive marketplace. I used registration and service request funnels to find where drivers dropped out, then checked which groups returned after 1, 7 and 30 days.
 
-## How I measure growth
+Our team grew monthly active users from **15,000 to 32,000 in five months**. Monthly service leads rose from **212 to 329**. [Read the case study](https://github.com/whoisrituraj/Garagi#what-changed)
 
-At **EGARAGI**, a UAE automotive marketplace, our team grew monthly active users from **15,000 to 32,000 in five months**. The metric I watched alongside that was how many people actually asked for a service. Monthly service leads rose from **212 to 329**.
+### [Parivar Mitra · Taking a family services app from prototype to Android testing](https://github.com/whoisrituraj/parivar-mitra-android)
 
-At **SwoshsVPN**, I worked on a different question. Which trial users become paying subscribers, and which ones renew? I led work on onboarding, trial conversion and retention across the US, UK and Canada.
+I designed and built a way for families to request help in English, Hindi or Marathi. A customer can explain a need by voice or text. The app gives an estimate, and a person reviews the scope before sending payment instructions. That decision shaped what I included in the first Android release.
 
-I use **Firebase, GA4, Amplitude and AppsFlyer** to follow those journeys, compare groups of users and decide what to test next.
+I took the app from Figma prototypes through Flutter development and closed testing on Google Play. [See the product decisions and code](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions)
+
+### SwoshsVPN · Improving the first session and paid conversion
+
+For a subscription VPN, a successful first connection tells me whether someone managed to use the product. I tracked that step alongside paid conversion and ran A/B tests on onboarding, trials and paywalls across about **80,000 installs**.
+
+| Outcome | Before | After | Change |
+| --- | ---: | ---: | ---: |
+| First server connection rate | 60% | 85% | +25 percentage points |
+| Trial-to-paid conversion | 18% | 24% | +6 percentage points |
