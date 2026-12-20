@@ -29,8 +29,10 @@ As Product & Growth Marketing Manager, I used registration, retention and servic
 
 ### Parivar Mitra
 
+**Android app · Version 1.2.2 (build 6)**
+
 **What should AI handle when a family is arranging help from abroad?** I let the assistant suggest a service and prefill the request in English, Hindi or Marathi. The customer decides whether to submit it. A person confirms the scope and payment instructions.
 
 I took the Android app from Figma prototypes through Flutter development and Google Play closed testing.
 
-[Read the product decisions](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions) · [Browse the Flutter source](https://github.com/whoisrituraj/parivar-mitra-android/tree/main/lib) · [Visit Parivar Mitra](https://www.parivarmitra.com/)
+[Read the product decisions](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions) · [Browse the V1 Flutter source](https://github.com/whoisrituraj/parivar-mitra-android/tree/main/lib) · [Visit Parivar Mitra](https://www.parivarmitra.com/)
