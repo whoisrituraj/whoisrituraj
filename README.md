@@ -8,7 +8,7 @@ I lead a **15-person team** at EGARAGI and own the product roadmap for a UAE aut
 
 | Product | Customer outcome | Result |
 | --- | --- | --- |
-| [EGARAGI](https://github.com/whoisrituraj/Garagi#what-changed) | Monthly active users | **15,000 → 32,000** in five months |
+| [EGARAGI](https://github.com/whoisrituraj/egaragi#what-changed) | Monthly active users | **15,000 → 32,000** in five months |
 | EGARAGI | Monthly service leads | **212 → 329** (+55%) |
 | [SwoshsVPN](#swoshsvpn) | First successful connection | **60% → 85%** (+25 percentage points) |
 | SwoshsVPN | Trial-to-paid conversion | **18% → 24%** (+6 percentage points) |
@@ -21,7 +21,7 @@ I lead a **15-person team** at EGARAGI and own the product roadmap for a UAE aut
 
 As Product & Growth Marketing Manager, I used registration, retention and service request data to set sprint priorities across engineering, design, QA, marketing and operations. I also built partnerships across seven service categories, including insurance and roadside assistance.
 
-[Explore the marketplace case study](https://github.com/whoisrituraj/Garagi)
+[Explore the marketplace case study](https://github.com/whoisrituraj/egaragi)
 
 ### SwoshsVPN
 
