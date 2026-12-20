@@ -1,29 +1,36 @@
-# Rituraj Srivastava
+# Rituraj Srivastava · Senior Product Manager
 
-**Senior Product Management · Mobile apps, marketplaces & subscriptions**  
-Dubai, UAE · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/) · [Parivar Mitra](https://www.parivarmitra.com/)
+**Mobile apps, marketplaces and subscriptions** · Dubai, UAE · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
-I’ve spent 14+ years working on digital products, starting in UX and quality assurance, then moving into development and product leadership. At EGARAGI, I own the product roadmap and lead a team of 15 across product, engineering, design, QA, marketing and operations.
+I lead a **15-person team** at EGARAGI and own the product roadmap for a UAE automotive marketplace. Over 14+ years in digital products, I’ve worked across UX, quality assurance, software development and product growth.
 
-## Selected product work
+## Product impact
 
-### [EGARAGI · Turning marketplace visits into service requests](https://github.com/whoisrituraj/Garagi)
+| Product | Customer outcome | Result |
+| --- | --- | --- |
+| [EGARAGI](https://github.com/whoisrituraj/Garagi#what-changed) | Monthly active users | **15,000 → 32,000** in five months |
+| EGARAGI | Monthly service leads | **212 → 329** (+55%) |
+| [SwoshsVPN](#swoshsvpn) | First successful connection | **60% → 85%** (+25 percentage points) |
+| SwoshsVPN | Trial-to-paid conversion | **18% → 24%** (+6 percentage points) |
 
-As Product & Growth Marketing Manager, I set sprint priorities for a UAE automotive marketplace. I used registration and service request funnels to find where drivers dropped out, then checked which groups returned after 1, 7 and 30 days.
+## Product decisions
 
-Our team grew monthly active users from **15,000 to 32,000 in five months**. Monthly service leads rose from **212 to 329**. [Read the case study](https://github.com/whoisrituraj/Garagi#what-changed)
+### EGARAGI
 
-### [Parivar Mitra · Taking a family services app from prototype to Android testing](https://github.com/whoisrituraj/parivar-mitra-android)
+**Where should the team focus when usage is growing?** Drivers used our valuation tools about 3,300 times a month. A price check could answer a driver’s question in one visit. Service partners needed a different outcome — a request they could act on.
 
-I designed and built a way for families to request help in English, Hindi or Marathi. A customer can explain a need by voice or text. The app gives an estimate, and a person reviews the scope before sending payment instructions. That decision shaped what I included in the first Android release.
+As Product & Growth Marketing Manager, I used registration, retention and service request data to set sprint priorities across engineering, design, QA, marketing and operations. I also built partnerships across seven service categories, including insurance and roadside assistance.
 
-I took the app from Figma prototypes through Flutter development and closed testing on Google Play. [See the product decisions and code](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions)
+[Explore the marketplace case study](https://github.com/whoisrituraj/Garagi)
 
-### SwoshsVPN · Improving the first session and paid conversion
+### SwoshsVPN
 
-For a subscription VPN, a successful first connection tells me whether someone managed to use the product. I tracked that step alongside paid conversion and ran A/B tests on onboarding, trials and paywalls across about **80,000 installs**.
+**Could new subscribers use the product before deciding to pay?** I paired the first successful server connection with trial conversion so we could see both steps. I ran A/B tests on onboarding, trial offers and paywalls across approximately 80,000 installs. The app reached 2.4 million lifetime downloads.
 
-| Outcome | Before | After | Change |
-| --- | ---: | ---: | ---: |
-| First server connection rate | 60% | 85% | +25 percentage points |
-| Trial-to-paid conversion | 18% | 24% | +6 percentage points |
+### Parivar Mitra
+
+**What should AI handle when a family is arranging help from abroad?** I let the assistant suggest a service and prefill the request in English, Hindi or Marathi. The customer decides whether to submit it. A person confirms the scope and payment instructions.
+
+I took the Android app from Figma prototypes through Flutter development and Google Play closed testing.
+
+[Read the product decisions](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions) · [Browse the Flutter source](https://github.com/whoisrituraj/parivar-mitra-android/tree/main/lib) · [Visit Parivar Mitra](https://www.parivarmitra.com/)
