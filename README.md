@@ -35,4 +35,4 @@ As Product & Growth Marketing Manager, I used registration, retention and servic
 
 I took the Android app from Figma prototypes through Flutter development and Google Play closed testing.
 
-[Read the product decisions](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions) · [Browse the V1 Flutter source](https://github.com/whoisrituraj/parivar-mitra-android/tree/main/lib) · [Visit Parivar Mitra](https://www.parivarmitra.com/)
+[Read the product decisions](https://github.com/whoisrituraj/parivar-mitra-android#product-decisions) · [Browse the Android 1.2.2 source](https://github.com/whoisrituraj/parivar-mitra-android/tree/main/lib) · [Visit Parivar Mitra](https://www.parivarmitra.com/)
