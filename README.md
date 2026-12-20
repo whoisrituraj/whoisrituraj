@@ -4,13 +4,14 @@
 
 I lead a **15-person team** at EGARAGI and own the roadmap for a UAE automotive marketplace. In five months, we grew monthly active users from **15,000 to 32,000**. My work spans 14+ years across UX, engineering, QA and product growth.
 
-## Three products, three decisions
+## Selected product work
 
-| Product | Decision I owned | What changed |
+| Product | Product focus | Results and delivery |
 | --- | --- | --- |
 | [**EGARAGI**](https://github.com/whoisrituraj/egaragi) | Separate useful price checks from leads a service partner could act on. | Monthly leads grew from **212 to 329**. Google Ads cost per install fell from **AED 5.90 to 2.94**. |
 | [**SwoshsVPN**](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md) | Review first connection alongside trial conversion when testing onboarding and offers. | First connection rose from **60% to 85%**. Trial-to-paid conversion rose from **18% to 24%**. |
 | [**Parivar Mitra**](https://github.com/whoisrituraj/parivar-mitra-android) | Give AI the first draft of a service request and keep confirmation with people. | I took the app from a Figma prototype through Flutter development and **Google Play closed testing** in three languages. |
+| [**Caribou Coffee Kuwait**](https://github.com/whoisrituraj/caribou-coffee-kuwait) | Help customers find a coffeehouse, explore the menu and track pickup. | I designed the mobile UI/UX for iOS and Android and handled the website architecture and development. |
 
 The growth figures describe team results across each product. The case studies explain what I measured, what I would test next and where attribution is uncertain.
 
