@@ -1,20 +1,24 @@
 # Rituraj Srivastava · Senior Product Manager
 
-**Dubai, UAE** · Consumer marketplaces, subscriptions and AI-assisted services · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
+**Dubai, UAE** · Open to senior product and growth roles in the UAE, India and remotely  
+[Portfolio & résumé summary](https://whoisrituraj.github.io/) · [Product management playbook](https://github.com/whoisrituraj/product-management-playbook) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
-I lead a **15-person cross-functional team** at EGARAGI, where I own the product roadmap, set sprint priorities and work with partners across seven service categories. In five months, we grew monthly active users from **15,000 to 32,000**.
+I build consumer products for people who need something to happen after they sign up. A driver needs a provider to respond. A family needs a confirmed appointment. A VPN subscriber needs a working connection.
 
-My 14+ years in digital products span UX, engineering, QA and growth. I focus on what happens after acquisition. Can a driver reach a provider? Can a new subscriber get connected? Does a family know who will confirm their request?
+## Selected team results
 
-## Team results
-
-| Product | Customer or business metric | Before → After | Change |
+| Audience growth | Service demand | Acquisition cost | Product scale |
 | --- | --- | --- | --- |
-| [EGARAGI](https://github.com/whoisrituraj/egaragi) | Monthly active users over five months | 15,000 → 32,000 | **+113%** |
-| EGARAGI | Monthly service leads | 212 → 329 | **+55%** |
-| EGARAGI | Google Ads cost per install | AED 5.90 → AED 2.94 | **−50%** |
-| [SwoshsVPN](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md) | First successful connection rate | 60% → 85% | **+25 percentage points** |
-| SwoshsVPN | Trial-to-paid conversion | 18% → 24% | **+6 percentage points** |
+| **+113%** monthly active users | **+55%** monthly service leads | **−50%** Google Ads cost per install | **2.4M** lifetime downloads |
+| EGARAGI · 15K → 32K in five months | EGARAGI · 212 → 329 | EGARAGI · AED 5.90 → 2.94 | SwoshsVPN · Consumer VPN |
+
+## Product leadership
+
+Over **15 years in digital products**, I’ve worked across UX, engineering, QA and growth. As **Senior Project Manager at EGARAGI** through December 2026, I reported to the founder, led a **15-person cross-functional team**, owned the roadmap and set sprint priorities across seven service categories.
+
+I used GA4, Firebase and Amplitude to examine onboarding, service inquiries and retention. At SwoshsVPN, I looked at first connection and paid conversion together. **First connection rose from 60% to 85%**, and **trial-to-paid conversion rose from 18% to 24%**. These are team outcomes across the product.
+
+[01 EGARAGI](https://github.com/whoisrituraj/egaragi) · [02 Parivar Mitra](https://github.com/whoisrituraj/parivar-mitra-android) · [03 Caribou Coffee](https://github.com/whoisrituraj/caribou-coffee-kuwait) · [04 SwoshsVPN](https://github.com/whoisrituraj/swoshsvpn)
 
 ## [EGARAGI](https://github.com/whoisrituraj/egaragi) · What counts as a lead?
 
@@ -27,19 +31,6 @@ A driver who checks a car’s value and leaves may have found exactly what they 
 </p>
 
 [Explore the marketplace and measurement decisions](https://github.com/whoisrituraj/egaragi#a-decision-about-what-to-count)
-
-## [SwoshsVPN](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md) · Activation and subscription growth
-
-I owned the subscription journey from acquisition through renewal in the US, UK and Canada. We ran A/B tests on onboarding, trial offers and paywalls across **about 80,000 installs**. I reviewed first connection alongside paid conversion to see whether customers could use the VPN before committing to it.
-
-<p align="center">
-<a href="https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md"><img width="21%" alt="Server locations and favorites" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-locations.png"></a>
-<a href="https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md"><img width="21%" alt="VPN connection in progress" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-connecting.jpg"></a>
-<a href="https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md"><img width="21%" alt="Active VPN connection and session timer" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-connected.jpg"></a>
-<a href="https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md"><img width="21%" alt="Auto-connect, kill switch and split tunneling settings" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-controls.png"></a>
-</p>
-
-The product reached **2.4 million lifetime downloads**. [Read the case study and experiment brief](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md)
 
 ## [Parivar Mitra](https://github.com/whoisrituraj/parivar-mitra-android) · From prototype to closed testing
 
@@ -67,3 +58,23 @@ I designed the **iOS and Android UI/UX** and handled **website architecture and 
 </p>
 
 [View the website and mobile design case study](https://github.com/whoisrituraj/caribou-coffee-kuwait) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
+
+## [SwoshsVPN](https://github.com/whoisrituraj/swoshsvpn) · Activation and subscription growth
+
+I owned the subscription journey from acquisition through renewal in the US, UK and Canada. We ran A/B tests on onboarding, trial offers and paywalls across **about 80,000 installs**. I reviewed first connection alongside paid conversion to see whether customers could use the VPN before committing to it.
+
+<p align="center">
+<a href="https://github.com/whoisrituraj/swoshsvpn"><img width="21%" alt="Server locations and favorites" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-locations.png"></a>
+<a href="https://github.com/whoisrituraj/swoshsvpn"><img width="21%" alt="VPN connection in progress" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-connecting.jpg"></a>
+<a href="https://github.com/whoisrituraj/swoshsvpn"><img width="21%" alt="Active VPN connection and session timer" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-connected.jpg"></a>
+<a href="https://github.com/whoisrituraj/swoshsvpn"><img width="21%" alt="Auto-connect, kill switch and split tunneling settings" src="https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/swosh-controls.png"></a>
+</p>
+
+The product reached **2.4 million lifetime downloads**. [Read the case study and experiment brief](https://github.com/whoisrituraj/swoshsvpn)
+
+## How I make product decisions
+
+[Explore seven worked examples](https://github.com/whoisrituraj/product-management-playbook) covering a service request PRD, a KPI tree, RICE prioritization, a quarterly roadmap, AI safeguards, a renewal experiment and a launch checklist. The examples use illustrative assumptions so you can follow the reasoning.
+
+**Tools** · Amplitude, GA4, Firebase, Figma and Flutter  
+[View my portfolio](https://whoisrituraj.github.io/) · [Discuss a senior product or growth role on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
