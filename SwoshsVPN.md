@@ -6,6 +6,27 @@ A trial can start before a customer knows whether the VPN works on their device.
 
 I owned the customer journey from acquisition through onboarding, trial, renewal and retention. I ran A/B tests on onboarding, trial offers and paywalls across approximately **80,000 installs**. The app reached **2.4 million lifetime downloads**. That figure describes the scale of the product, separate from the test population.
 
+## The first connection
+
+The app shows three distinct steps. A customer picks a location, waits for the connection, then sees the active session and elapsed time. For activation, the important moment is when the app confirms the connection. Tapping the power button only tells me someone tried.
+
+<p align="center">
+<img src="swosh-locations.png" width="30%" alt="SwoshsVPN server picker with locations and favorites"> &nbsp;
+<img src="swosh-connecting.jpg" width="30%" alt="Connecting state with a callout about the product’s zero-log policy"> &nbsp;
+<img src="swosh-connected.jpg" width="30%" alt="Connected session with elapsed time and selected location">
+</p>
+
+### Returning to the app
+
+Light mode changes how the session looks. Auto-connect, the kill switch and split tunneling change how the VPN behaves. That distinction matters when interpreting repeat use. A customer who enables auto-connect can use the VPN every day without opening the app every day.
+
+<p align="center">
+<img src="swosh-light.jpg" width="30%" alt="Active SwoshsVPN connection in light mode"> &nbsp;
+<img src="swosh-controls.png" width="30%" alt="VPN settings showing auto-connect, kill switch and split tunneling">
+</p>
+
+*SwoshsVPN promotional images. The screens illustrate the product experience. The results below cover the broader subscription work.*
+
 ## What moved
 
 ![First successful connection increased from 60% to 85%. Trial-to-paid conversion increased from 18% to 24%. Both charts use the same 0–100% scale.](subscription-outcomes.svg)
