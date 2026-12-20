@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" aria-label="SwoshsVPN activation and conversion rates">
+<rect width="960" height="284" fill="#10253b" rx="18"/>
+<g font-family="Arial, sans-serif" fill="white">
+<text x="38" y="43" font-size="16" letter-spacing="2" font-weight="bold" fill="#8de6cf">SWOSHSVPN   /   SUBSCRIPTIONS</text>
+<circle cx="655" cy="37" r="6" fill="#9eb2ca"/><text x="672" y="43" font-size="17">Starting rate</text>
+<circle cx="807" cy="37" r="6" fill="#53dcc0"/><text x="824" y="43" font-size="17">Ending rate</text>
+<path d="M38 65H922M479 93V251" stroke="#37526d"/>
+<g transform="translate(38 0)"><text font-size="26" font-weight="bold" y="111">First connection</text><rect y="138" width="344" height="20" rx="5" fill="#253e55"/><rect y="138" width="206.4" height="20" rx="5" fill="#9eb2ca"/><text x="404" y="155" font-size="21" font-weight="bold" text-anchor="end">60%</text><rect y="180" width="344" height="20" rx="5" fill="#253e55"/><rect y="180" width="292.4" height="20" rx="5" fill="#53dcc0"/><text x="404" y="197" font-size="21" font-weight="bold" text-anchor="end">85%</text><text y="245" fill="#8de6cf" font-size="20">+25 percentage points</text></g><g transform="translate(516 0)"><text font-size="26" font-weight="bold" y="111">Trial to paid</text><rect y="138" width="344" height="20" rx="5" fill="#253e55"/><rect y="138" width="61.92" height="20" rx="5" fill="#9eb2ca"/><text x="404" y="155" font-size="21" font-weight="bold" text-anchor="end">18%</text><rect y="180" width="344" height="20" rx="5" fill="#253e55"/><rect y="180" width="82.56" height="20" rx="5" fill="#53dcc0"/><text x="404" y="197" font-size="21" font-weight="bold" text-anchor="end">24%</text><text y="245" fill="#8de6cf" font-size="20">+6 percentage points</text></g>
+</g></svg>
