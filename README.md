@@ -76,5 +76,12 @@ The product reached **2.4 million lifetime downloads**. [Read the case study and
 
 [Explore seven worked examples](https://github.com/whoisrituraj/product-management-playbook) covering a service request PRD, a KPI tree, RICE prioritization, a quarterly roadmap, AI safeguards, a renewal experiment and a launch checklist. The examples use illustrative assumptions so you can follow the reasoning.
 
+## Certifications
+
+| Credential | Issuer | Issued | Credential ID |
+| --- | --- | --- | --- |
+| [Scrum Fundamentals Certified (SFC)](https://github.com/whoisrituraj/whoisrituraj/blob/main/certificates/scrum-fundamentals.pdf) | SCRUMstudy | 21 Dec 2026 | 1218881 |
+| [Six Sigma Yellow Belt (SSYB)](https://github.com/whoisrituraj/whoisrituraj/blob/main/certificates/six-sigma-yellow-belt.pdf) | 6sigmastudy | 21 Dec 2026 | 1218883 |
+
 **Tools** · Amplitude, GA4, Firebase, Figma and Flutter  
 [View my portfolio](https://whoisrituraj.github.io/) · [Discuss a senior product or growth role on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
