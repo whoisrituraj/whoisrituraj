@@ -1,4 +1,4 @@
-# Rituraj Srivastava · Senior Product Manager
+# Rituraj Srivastava
 
 **Dubai, UAE** · Open to senior product and growth roles in the UAE, India and remotely  
 [Portfolio & résumé summary](https://whoisrituraj.github.io/) · [UI/UX design portfolio](https://github.com/whoisrituraj#uiux-design-portfolio) · [Product management playbook](https://github.com/whoisrituraj/product-management-playbook) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
