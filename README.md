@@ -1,7 +1,7 @@
 # Rituraj Srivastava · Senior Product Manager
 
 **Dubai, UAE** · Open to senior product and growth roles in the UAE, India and remotely  
-[Portfolio & résumé summary](https://whoisrituraj.github.io/) · [Product management playbook](https://github.com/whoisrituraj/product-management-playbook) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
+[Portfolio & résumé summary](https://whoisrituraj.github.io/) · [UI/UX design portfolio](https://github.com/whoisrituraj#uiux-design-portfolio) · [Product management playbook](https://github.com/whoisrituraj/product-management-playbook) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
 I build consumer products for people who need something to happen after they sign up. A driver needs a provider to respond. A family needs a confirmed appointment. A VPN subscriber needs a working connection.
 
@@ -75,6 +75,19 @@ The product reached **2.4 million lifetime downloads**. [Read the case study and
 ## How I make product decisions
 
 [Explore seven worked examples](https://github.com/whoisrituraj/product-management-playbook) covering a service request PRD, a KPI tree, RICE prioritization, a quarterly roadmap, AI safeguards, a renewal experiment and a launch checklist. The examples use illustrative assumptions so you can follow the reasoning.
+
+## UI/UX design portfolio
+
+[![Rituraj Srivastava’s design portfolio cover with automotive, retail and coffee imagery](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/design-portfolio-cover.jpg)](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/rituraj-design-portfolio.pdf)
+
+**[Download the portfolio (PDF, 58 pages)](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/rituraj-design-portfolio.pdf)** · [Dribbble](https://dribbble.com/RITURAJSRIVASTAVA)
+
+I revisited eight brands I’ve worked with to explore new design concepts. These studies use sample data and stock or AI-generated photography. The original client deliverables are separate.
+
+- **EGARAGI · pp. 11–16** — How do you fit eight services on a phone without making a stranded driver hunt for roadside help?
+- **Parivar Mitra · pp. 51–52** — A family can follow a clinic visit from home and review costs before approving them.
+- **Caribou Coffee Kuwait · p. 47** — A time-aware menu brings the drink, pickup location and wait time into one view.
+- **SwoshsVPN · pp. 19–21** — A connection button and a sequence of store screens make a change in privacy status visible.
 
 ## Certifications
 
