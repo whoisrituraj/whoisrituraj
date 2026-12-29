@@ -16,7 +16,7 @@ I’ve spent **15 years in digital products**, including **9+ years in product m
 
 ## Product leadership and go-to-market strategy
 
-**Roadmap and delivery.** As Senior Project Manager at EGARAGI through December 2026, I reported to the founder and led a 15-person team across product, engineering, design, marketing and operations. I owned the roadmap and set sprint priorities across seven service categories.
+**Roadmap and delivery.** At EGARAGI (December 2022 to December 2026), I reported to the founder and led a 15-person team across product, engineering, design, marketing and operations. I owned the roadmap and set sprint priorities across seven service categories.
 
 **Positioning and sales enablement.** I’ve spent 5+ years marketing B2B products to audiences including freight forwarders, importers, distributors and dealerships. I use customer segmentation and competitive research to decide what to emphasize in launch campaigns, sales decks, one-pagers and product demos.
 
