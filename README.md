@@ -1,11 +1,19 @@
+[![Rituraj Srivastava, product marketing, growth and UI/UX design in Dubai](https://whoisrituraj.github.io/assets/og.jpg)](https://whoisrituraj.github.io/)
+
 # Rituraj Srivastava
 
 **Senior Product Manager · Senior Product Marketing Manager**
 
-Dubai, UAE · Open to roles in the UAE, India and remotely worldwide  
-[Portfolio & résumé summary](https://whoisrituraj.github.io/) · [UI/UX design portfolio](https://github.com/whoisrituraj#uiux-design-portfolio) · [Product management playbook](https://github.com/whoisrituraj/product-management-playbook) · [Connect on LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
+Dubai, UAE · Open to roles in the UAE, India and remotely worldwide
 
-I’ve spent **15 years in digital products**, including **9+ years in product marketing and growth**. I lead product roadmaps and go-to-market strategy for marketplaces, subscription apps and B2B platforms. Two questions guide my work. What will make someone try the product? What has to happen before they’ll pay for it or come back?
+[![Portfolio](https://img.shields.io/badge/Portfolio-whoisrituraj.github.io-ff9a1f?style=for-the-badge&labelColor=1a1208)](https://whoisrituraj.github.io/)
+[![Design portfolio](https://img.shields.io/badge/Design-8_brand_concepts-ff9a1f?style=for-the-badge&labelColor=1a1208)](https://whoisrituraj.github.io/design.html)
+[![Product playbook](https://img.shields.io/badge/Playbook-7_worked_examples-ff9a1f?style=for-the-badge&labelColor=1a1208)](https://github.com/whoisrituraj/product-management-playbook)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-whoisrituraj-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/whoisrituraj/)
+[![Dribbble](https://img.shields.io/badge/Dribbble-RITURAJSRIVASTAVA-ea4c89?style=for-the-badge&logo=dribbble&logoColor=white)](https://dribbble.com/RITURAJSRIVASTAVA)
+[![Email](https://img.shields.io/badge/Email-business.rituraj%40gmail.com-1a1208?style=for-the-badge&logo=gmail&logoColor=white)](mailto:business.rituraj@gmail.com)
+
+I’ve spent **14 years in digital products**, including **9+ years in product marketing and growth**. I lead product roadmaps and go-to-market strategy for marketplaces, subscription apps and B2B platforms. Two questions guide my work. What will make someone try the product? What has to happen before they’ll pay for it or come back?
 
 ## Selected team results
 
@@ -93,9 +101,9 @@ The product reached **2.4 million lifetime downloads**. [Read the case study and
 
 ## UI/UX design portfolio
 
-[![Rituraj Srivastava’s design portfolio cover with automotive, retail and coffee imagery](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/design-portfolio-cover.jpg)](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/rituraj-design-portfolio.pdf)
+[![Rituraj Srivastava’s design portfolio cover with automotive, retail and coffee imagery](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/design-portfolio-cover.jpg)](https://whoisrituraj.github.io/design.html)
 
-**[Download the portfolio (PDF, 58 pages)](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/rituraj-design-portfolio.pdf)** · [Dribbble](https://dribbble.com/RITURAJSRIVASTAVA)
+**[Browse the design portfolio online](https://whoisrituraj.github.io/design.html)** · [Download the PDF (58 pages)](https://raw.githubusercontent.com/whoisrituraj/whoisrituraj/main/rituraj-design-portfolio.pdf) · [Dribbble](https://dribbble.com/RITURAJSRIVASTAVA)
 
 I revisited eight brands I’ve worked with to explore new design concepts. These studies use sample data and stock or AI-generated photography. The original client deliverables are separate.
 
